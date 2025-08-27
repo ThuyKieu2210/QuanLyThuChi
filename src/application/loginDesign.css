@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+.left-form {
+    -fx-background-color: linear-gradient(to bottom right, #11f4d6, #11f263);
+    -fx-border-color: #333; /* Đổi màu viền thành tối hơn */
+    -fx-border-width: 1px 0px 1px 1px; /* Tăng độ dày đường viền */
+}
+
+.close {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.close:hover {
+    -fx-background-color: #d71623; /* Đổi màu khi hover thành màu đỏ */
+}
